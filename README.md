@@ -110,7 +110,60 @@ Terraform-Project/
 ├── userdata1.sh
 ├── .gitignore
 ├── .terraform.lock.hcl
-└── README.md
+└── README.md 
+
+📸 Project Demonstration
+
+1. Web Server Deployment
+
+EC2 Instance 1
+
+"Server 1" (<img width="1366" height="678" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/1f04cff7-999e-47c1-867b-c4fc2084fabf" />
+)
+
+EC2 Instance 2
+
+"Server 2" (<img width="1366" height="671" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/9a5fbb8f-e759-4714-a99b-9a546637133d" />
+)
+
+2. AWS Infrastructure
+
+VPC Resource Map
+
+"VPC" (<img width="1366" height="684" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/56a19822-2d9b-4e61-8ff3-d9eb6f7b5e99" />
+)
+
+EC2 Instances
+
+"EC2" (<img width="1362" height="681" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/209cf0fe-6b94-4913-9b83-b99cb5279ba3" />
+)
+
+Application Load Balancer
+
+"Load Balancer" (<img width="1366" height="679" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/5362962d-e5d5-4402-98bf-8a809da3fcb7" />
+)
+
+Internet Gateway
+
+"Internet Gateway" (<img width="1366" height="676" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/dba3b786-2bb0-4ebc-a831-81cda66b3705" />
+)
+
+Amazon S3 Bucket
+
+"S3" (<img width="1366" height="687" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/b3c92d6a-b0a5-482f-9cfa-28355b8c9b78" />
+)
+
+3. Terraform Execution
+
+Infrastructure Provisioning
+
+"Terraform Apply" (<img width="1366" height="717" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/e1733828-a7f4-4810-abae-e25b4bdb4f63" />
+)
+
+Infrastructure Cleanup
+
+"Terraform Destroy" (<img width="1366" height="721" alt="Screenshot (45)" src="https://github.com/user-attachments/assets/bca8ba86-517f-4b6c-b163-63476c772924" />
+)
 
 🚀 Deployment Steps
 
